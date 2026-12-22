@@ -1,0 +1,123 @@
+{
+ "questions": {
+  "rows": 1000000,
+  "seconds to write": 8.26,
+  "the whole table": {
+   "rows": 1000000,
+   "% of the file": 100.0,
+   "seconds": 0.447
+  },
+  "one column (price)": {
+   "rows": 1000000,
+   "% of the file": 6.87,
+   "seconds": 0.05
+  },
+  "price and quantity in Lima, last 5% of the time": {
+   "rows": 5827,
+   "% of the file": 1.17,
+   "seconds": 0.013
+  },
+  "the note of one id": {
+   "rows": 1,
+   "% of the file": 0.7,
+   "seconds": 0.004
+  },
+  "prices above 1,000": {
+   "rows": 42,
+   "% of the file": 1.83,
+   "seconds": 0.009
+  },
+  "prices in Ulm, at any time": {
+   "rows": 13096,
+   "% of the file": 8.96,
+   "seconds": 0.094
+  },
+  "the same with CSV": {
+   "rows": 5827,
+   "% of the file": 100,
+   "seconds": 1.228
+  }
+ },
+ "sizes": {
+  "CSV": 124.0,
+  "CSV, compressed": 43.2,
+  "colfile, plain values, not compressed": 110.7,
+  "colfile, plain values, compressed": 34.8,
+  "colfile": 30.1
+ },
+ "targets": {
+  "1024": {
+   "MB": 31.87,
+   "pages": 7098,
+   "% read for the question": 2.39
+  },
+  "4096": {
+   "MB": 30.11,
+   "pages": 1784,
+   "% read for the question": 1.17
+  },
+  "16384": {
+   "MB": 28.68,
+   "pages": 452,
+   "% read for the question": 1.04
+  }
+ },
+ "versions": {
+  "3,000 rows inserted at two places": {
+   "fixed pages": {
+    "MB": 3.14,
+    "MB new": 2.89
+   },
+   "pages by content": {
+    "MB": 3.11,
+    "MB new": 0.62
+   },
+   "pages by content, 1,024 rows": {
+    "MB": 3.29,
+    "MB new": 0.37
+   }
+  },
+  "4,000 rows deleted at two places": {
+   "fixed pages": {
+    "MB": 2.93,
+    "MB new": 2.68
+   },
+   "pages by content": {
+    "MB": 2.9,
+    "MB new": 0.7
+   },
+   "pages by content, 1,024 rows": {
+    "MB": 3.07,
+    "MB new": 0.18
+   }
+  },
+  "10,000 rows added at the end": {
+   "fixed pages": {
+    "MB": 3.35,
+    "MB new": 0.37
+   },
+   "pages by content": {
+    "MB": 3.32,
+    "MB new": 0.36
+   },
+   "pages by content, 1,024 rows": {
+    "MB": 3.51,
+    "MB new": 0.39
+   }
+  },
+  "100 prices changed": {
+   "fixed pages": {
+    "MB": 3.05,
+    "MB new": 0.21
+   },
+   "pages by content": {
+    "MB": 3.01,
+    "MB new": 0.21
+   },
+   "pages by content, 1,024 rows": {
+    "MB": 3.2,
+    "MB new": 0.19
+   }
+  }
+ }
+}
